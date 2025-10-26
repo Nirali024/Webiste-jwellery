@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aortas Jewels - Jewellery Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">Aortas Jewels</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="form-section">
+        <h2>Start Your Jewellery Store</h2>
+        <form>
+            <label for="firstName">First Name</label>
+<input id="firstName" type="text" placeholder="First Name" required>
+
+<label for="lastName">Last Name</label>
+<input id="lastName" type="text" placeholder="Last Name" required>
+
+<label for="email">Email</label>
+<input id="email" type="email" placeholder="Email" required>
+
+<label for="phone">Phone Number</label>
+<input id="phone" type="tel" placeholder="Phone Number" required>
+            <select id="country" required>
+                <option value="">Select Country</option>
+            </select>
+            
+            <select id="language-select" required>
+                <option value="">Select Language</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+            </select>
+            <button type="submit">Start Now</button>
+        </form>
+    </section>
+
+    <section id="shop">
+        <h2>Jewellery Catalog</h2>
+        <div class="filters">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="rings">Rings</option>
+                <option value="necklaces">Necklaces</option>
+                <option value="earrings">Earrings</option>
+                <option value="bracelets">Bracelets</option>
+            </select>
+            <input type="range" id="priceRange" min="0" max="100000" value="50000">
+            <span id="priceValue">₹50,000</span>
+        </div>
+        <div class="product-grid" id="productGrid">
+            <!-- Sample products -->
+            <div class="product" data-category="rings" data-price="15000">
+                <img src="D:\Webiste jwellery\images_(13)[1].jpeg" alt="Diamond Eternal Jewellery Ring">
+                <h3>Diamond Ring</h3>
+                <p>₹70,000</p>
+            </div>
+            <div class="product" data-category="necklaces" data-price="40000">
+                <img src="D:\Webiste jwellery\images_(20)[1].jpeg" alt="Diamond Necklace">
+                <h3>Diamond Necklace</h3>
+                <p>₹1,60,000</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="login">
+        <h2>Login</h2>
+        <form>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+            </form>
+        </section>
+    
+        <footer>
+            <p>&copy; 2025 Aortas Jewels | All rights reserved.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+    </html>

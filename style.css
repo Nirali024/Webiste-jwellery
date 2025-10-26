@@ -1,0 +1,162 @@
+/* Reset browser default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #d4a373;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #d4a373;
+}
+
+/* Hero / form section */
+#form-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff3e6;
+}
+
+#form-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #5a3e2b;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+form input, form button {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form button {
+    background-color: #d4a373;
+    color: white;
+    border: none;
+    cursor: pointer;
+    grid-column: span 2;
+}
+
+form button:hover {
+    background-color: #c2854e;
+}
+
+/* Shop section */
+#shop {
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+#shop h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5a3e2b;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.product {
+    background-color: #fdf3e7;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+    color: #5a3e2b;
+}
+
+.product p {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Login section */
+#login {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#login h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #5a3e2b;
+}
+
+#login form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: grid;
+    gap: 15px;
+}
+
+footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 15px;
+    color: #555;
+    margin-top: 40px;
+}
